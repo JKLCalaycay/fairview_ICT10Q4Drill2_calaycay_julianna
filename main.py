@@ -10,7 +10,7 @@ def sample_numpy (e):
     sold_cookies = np.array([20, 20, 15, 30, 42, 20, 25])
 
     fig, ax = plt.subplots()
-    ax.plot(cookies, sold_cookies, marker='o', linestyle='-', color='b')
+    ax.plot(cookies, sold_cookies, marker='o', linestyle='-', color='b') #w3schools
     ax.set_title("Dubai Chewy Cookies Sold Per Day!")
 
     display(fig, target='output')
